@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="MakeupAppPage.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <h1>Glamify</h1>
+            <ul>
+                <li><a href="#home">Home</li>
+                <li><a  href="#products">Products</li>
+                <li><a  href="#signup">Sign Up</li>
+                 <li>   <div class="cart">
+                        🛒 Cart (<span id="cart-count">0</span>)
+                    </div></li> 
+            </ul>
+
+               <!-- <div class="cart">  -->
+  <!-- 🛒 Cart (<span id="cart-count">0</span>)
+</div>
+<button id="logoutBtn">Logout</button> -->
+
+        </nav>
+    </header>
+
+    <div id="home" class="image-container">
+      <img src="img/poster.jpg" alt="Makeup" />
+        <div class="text-overlay">
+        <h1>Discover Your Perfect Look</h1>
+        <p>Explore the latest makeup trends and products at your fingertips!</p>
+        </div>
+    </div>
+
+     <section id="products">
+        <h1>Featured Products</h1>
+        <div class="product-grid">
+            <div class="product-card">
+            <img src="img/lipstick.jpg" alt="Lipstick">
+            <h2>Lipsticks</h2>
+            <p>$15</p>
+            <button class="add-cart">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card">
+            <img src="img/eyeshadow.png" alt="Eyeshadow Palettes">
+            <h2>Eyeshadow Palettes</h2>
+            <p>$18</p>
+           <button class="add-cart">Add to Cart</button>
+
+            </div>
+
+            <div class="product-card">
+            <div class="product-card">
+            <img src="img/base.jpg" alt="Base Products">
+            <h2>Base Products</h2>
+            <p>$28</p>
+           <button class="add-cart">Add to Cart</button>
+
+            </div>
+        </div>
+     </section>
+<section id="auth-section">
+
+  <div class="classForm">
+
+    <div id="signupContainer">
+      <h1>Join Glamify</h1>
+
+      <form id="signupForm" class="register-form">
+        <div class="input-type">
+          <input type="text" id="signupUsername" placeholder="Enter username">
+        </div>
+
+        <div class="input-type">
+          <input type="email" id="signupEmail" placeholder="Enter email">
+        </div>
+
+        <div class="input-type">
+          <input type="password" id="signupPassword" placeholder="Enter password">
+        </div>
+
+        <button type="submit">Sign Up</button>
+      </form>
+
+      <p class="switch-text">
+        Already have an account?
+        <span id="showLogin">Login</span>
+      </p>
+    </div>
+
+
+    <div id="loginContainer" style="display: none;">
+      <h1>Login to Glamify</h1>
+
+      <form id="loginForm" class="register-form">
+        <div class="input-type">
+          <input type="email" id="loginEmail" placeholder="Enter email">
+        </div>
+
+        <div class="input-type">
+          <input type="password" id="loginPassword" placeholder="Enter password">
+        </div>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <p class="switch-text">
+        Don’t have an account?
+        <span id="showSignup">Sign Up</span>
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+
+    <footer>
+        <p>&copy; 2025 Glamify. All Rights Reserved.</p>
+    </footer>
+
+
+    
+</body>
+</html>
